@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "orbit";
+    src: url("/Orbit-Regular.woff2");
+}
+
+@layer components {
+    .font-orbit {
+        font-family: orbit;
+    }
+}
+
